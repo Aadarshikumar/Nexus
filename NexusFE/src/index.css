@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Avenir Next', 'Avenir', 'SF Pro Text', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f0f2f5;
+  color: #111b21;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  background: #f0f2f5;
+}
+
+:root {
+  --wa-green: #075e54;
+  --wa-green-dark: #054640;
+  --wa-accent: #25d366;
+  --wa-accent-dark: #1fa855;
+  --wa-chat-bg: #efeae2;
+  --wa-bubble-out: #dcf8c6;
+  --wa-bubble-in: #ffffff;
+  --wa-border: #d1d7db;
+}
+
+.wa-chat-bg {
+  background-color: var(--wa-chat-bg);
+  background-image:
+    radial-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+    radial-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+  background-size: 22px 22px, 44px 44px;
+  background-position: 0 0, 11px 11px;
+}

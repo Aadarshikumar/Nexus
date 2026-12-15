@@ -1,0 +1,13 @@
+{
+  "version": "5",
+  "dialect": "pg",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1779030246138,
+      "tag": "0000_living_magdalene",
+      "breakpoints": true
+    }
+  ]
+}
